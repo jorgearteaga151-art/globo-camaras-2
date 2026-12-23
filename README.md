@@ -17,7 +17,7 @@ python globo_camaras_7.0.py
 
 ### Linux y macOS
 ```
-cd ~/Downloads/globo-camaras-main
+cd downloads
 python3 globo_camaras_7.0.py
 ```
 
